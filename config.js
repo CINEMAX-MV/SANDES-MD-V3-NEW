@@ -18,7 +18,7 @@ function convertToBool(text, fault = 'true') {
     return text === fault ? true : false;
 }
 module.exports = {
-SESSION_ID: process.env.SESSION_ID || "ThI2yJpC#Q3v5G9WJR0tMlMh0vIOA5DSo9ysflslWNDsEYMwPAzM",
+SESSION_ID: process.env.SESSION_ID || "e0AH1STD#7qMkF3sdTYCz0gvpT9ebjNGNX_Kx4Q96Bcz__mmDouY",
 ALIVE_IMG : process.env.ALIVE_IMG || "https://database.ominisave.store/image/OMINISAVE_1793367040142_IY2OMG.png",
 AUTO_READ_STATUS: process.env.AUTO_READ_STATUS || "true", 
 };
